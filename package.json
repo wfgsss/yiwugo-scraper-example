@@ -1,0 +1,24 @@
+{
+  "name": "yiwugo-scraper-example",
+  "version": "1.0.0",
+  "description": "Example code for using the Yiwugo.com Scraper on Apify",
+  "main": "examples/price-monitor.js",
+  "scripts": {
+    "lint": "node scripts/lint-examples.js",
+    "test": "node scripts/test-examples.js"
+  },
+  "keywords": [
+    "yiwugo",
+    "scraper",
+    "apify",
+    "wholesale",
+    "web-scraping",
+    "e-commerce"
+  ],
+  "author": "wfgsss",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wfgsss/yiwugo-scraper-example.git"
+  }
+}
