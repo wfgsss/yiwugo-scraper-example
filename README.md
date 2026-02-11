@@ -254,6 +254,16 @@ The scraper returns structured data in JSON format:
 }
 ```
 
+## Example Scripts
+
+The `examples/` directory contains ready-to-run scripts:
+
+- **[price-monitor.js](examples/price-monitor.js)** — Track product prices over time and detect changes. Run daily/weekly via cron or [Apify Schedules](https://docs.apify.com/platform/schedules).
+
+```bash
+APIFY_TOKEN=your_token node examples/price-monitor.js "led lights" 100
+```
+
 ## Resources
 
 - [Yiwugo Scraper on Apify Store](https://apify.com/jungle_intertwining/yiwugo-scraper)
